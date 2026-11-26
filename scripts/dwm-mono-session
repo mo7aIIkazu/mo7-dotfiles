@@ -1,0 +1,3 @@
+#!/bin/sh
+"$HOME/.local/bin/slstatus-mono" &
+exec "$HOME/.local/bin/dwm-mono"

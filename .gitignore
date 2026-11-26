@@ -1,0 +1,10 @@
+*.o
+*.pkg.tar.*
+pkg/
+src/
+*.swp
+*.swo
+.env
+.env.*
+*.pem
+*.key
